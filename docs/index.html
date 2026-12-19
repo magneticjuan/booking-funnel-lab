@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive SQL and FastAPI case study about booking conversion.">
+  <title>Booking Funnel Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+  <main>
+    <nav aria-label="Portfolio links">
+      <a href="https://github.com/magneticjuan" class="author">Juan Sebastián Maldonado</a>
+      <div class="nav-actions">
+        <a href="https://github.com/magneticjuan/booking-funnel-lab" data-copy="code">Source code</a>
+        <button id="language" type="button" lang="es">Español</button>
+      </div>
+    </nav>
+    <header>
+      <p class="eyebrow" data-copy="label">Fictional booking data</p>
+      <h1>Booking Funnel Lab</h1>
+      <p class="intro" data-copy="intro">Of the quotes we sent, how many turned into paid bookings?</p>
+    </header>
+    <div class="filters">
+      <label for="period" data-copy="period">Quote period</label>
+      <select id="period">
+        <option value="all" data-copy="all">February–April 2025</option>
+        <option value="2025-02" data-copy="feb">February 2025</option>
+        <option value="2025-03" data-copy="mar">March 2025</option>
+        <option value="2025-04" data-copy="apr">April 2025</option>
+      </select>
+      <p id="cutoff" class="muted"></p>
+    </div>
+    <p id="status" role="status" class="muted" data-copy="loading">Loading results…</p>
+    <div id="results" hidden>
+      <div class="overview">
+        <section aria-labelledby="stage-heading" class="panel funnel">
+          <h2 id="stage-heading" data-copy="stages">Booking stages</h2>
+          <dl>
+            <div><dt data-copy="quoted">Quotes sent</dt><dd id="quoted-count">—</dd><span class="track" aria-hidden="true"><span id="quoted-bar"></span></span></div>
+            <div><dt data-copy="booked">Bookings confirmed</dt><dd id="booked-count">—</dd><span class="track" aria-hidden="true"><span id="booked-bar"></span></span></div>
+            <div><dt data-copy="paid">Bookings paid</dt><dd id="paid-count">—</dd><span class="track" aria-hidden="true"><span id="paid-bar"></span></span></div>
+          </dl>
+        </section>
+        <section class="panel conversion" aria-labelledby="conversion-heading">
+          <h2 id="conversion-heading" data-copy="conversion">Quote-to-payment conversion</h2>
+          <p id="rate" class="rate">—</p>
+          <p data-copy="denominator">Paid bookings as a share of quotes sent in the selected period.</p>
+        </section>
+      </div>
+      <section class="panel channels" aria-labelledby="channel-heading">
+        <h2 id="channel-heading" data-copy="channels">Performance by channel</h2>
+        <div class="table-wrap" role="region" aria-labelledby="channel-heading" tabindex="0">
+          <table>
+            <thead><tr>
+              <th scope="col" data-copy="channel">Channel</th>
+              <th scope="col" data-copy="quoted">Quotes sent</th>
+              <th scope="col" data-copy="booked">Bookings confirmed</th>
+              <th scope="col" data-copy="paid">Bookings paid</th>
+              <th scope="col" data-copy="shortRate">Conversion</th>
+            </tr></thead>
+            <tbody id="channels-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <p data-copy="method">The period groups quotes by the date they were sent. Confirmations and payments count through the cutoff, with one count per quote at each stage.</p>
+      <a href="https://github.com/magneticjuan/booking-funnel-lab/blob/main/sql/funnel.sql" data-copy="sql">Read the SQL query</a>
+    </footer>
+  </main>
+</body>
+</html>

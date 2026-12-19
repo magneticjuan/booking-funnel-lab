@@ -1,0 +1,35 @@
+{
+  "period": "2025-02",
+  "start": "2025-02-01",
+  "end_exclusive": "2025-03-01",
+  "as_of": "2025-05-15",
+  "totals": {
+    "quoted": 210,
+    "booked": 126,
+    "paid": 72,
+    "conversion_pct": 34.3
+  },
+  "channels": [
+    {
+      "channel": "direct",
+      "quoted": 70,
+      "booked": 53,
+      "paid": 27,
+      "conversion_pct": 38.6
+    },
+    {
+      "channel": "partner",
+      "quoted": 70,
+      "booked": 41,
+      "paid": 27,
+      "conversion_pct": 38.6
+    },
+    {
+      "channel": "search",
+      "quoted": 70,
+      "booked": 32,
+      "paid": 18,
+      "conversion_pct": 25.7
+    }
+  ]
+}
