@@ -4,6 +4,12 @@
 
 De las cotizaciones que enviamos en un mes, ¿cuántas se convirtieron en reservas confirmadas y cuántas se pagaron? Construí este tablero para que el denominador, la fecha de corte y la consulta se puedan revisar juntos. Todos los registros se generaron para este ejemplo de portafolio.
 
+## Entregable, resultado y aplicación
+
+- **Entregable.** Un tablero interactivo, un endpoint en FastAPI y una consulta SQL que sigue cada cotización hasta la reserva y el pago. La API y el tablero comparten el cálculo.
+- **Resultado de la demo.** De 78 cotizaciones enviadas por el canal de búsqueda en marzo, 37 llegaron a confirmarse y 18 se pagaron hasta el corte. La conversión de búsqueda fue del **23,1 %**, frente al **44,7 %** del canal directo.
+- **Aplicación.** En su revisión semanal, un equipo de reservas podría ver que 41 cotizaciones de búsqueda se quedaron antes de la confirmación y que 19 reservas confirmadas seguían pendientes de pago al corte. Así puede revisar el seguimiento de las cotizaciones y contactar a los clientes con pagos pendientes como dos tareas distintas.
+
 ## Cómo se calculan los indicadores
 
 - **Cohorte.** Una cotización pertenece al período en que se envió. Se incluye la fecha de inicio y se excluye la fecha final del período.

@@ -4,6 +4,12 @@
 
 Of the quotes we sent in a given month, how many turned into confirmed bookings, and how many were paid? I built this small dashboard to make the denominator, the cutoff date and the underlying query visible together. All records are generated for this portfolio example.
 
+## Deliverable, result and practical use
+
+- **Deliverable.** An interactive dashboard, a FastAPI endpoint and an SQL query that follows quotes through booking and payment. The API and the dashboard use the same calculation.
+- **Result in the demo.** Of 78 quotes sent through search in March, 37 reached confirmation and 18 were paid by the cutoff. Search converted at **23.1%**, compared with **44.7%** for direct quotes.
+- **Practical use.** In a weekly review, a reservations team could see that 41 search quotes stopped before confirmation and 19 confirmed bookings were unpaid at the cutoff. Those are two different follow-ups: review how quotes reach confirmation and check outstanding payments with customers.
+
 ## How the numbers work
 
 - **Cohort.** A quote belongs to the period in which it was sent. The start date is inclusive and the end date is exclusive.
